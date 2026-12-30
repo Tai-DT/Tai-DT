@@ -90,8 +90,9 @@ const kai = {
       <br/><br/>
       <b>🔊 Audio Tài Lộc</b>
       <br/>
-      <sub>Next.js • Sonic Noir Design<br/>Professional audio & karaoke equipment</sub>
+      <sub>Next.js • Sonic Noir Design<br/>Professional audio & karaoke equipment · <a href="https://audiotailoc.com/cong-cu">Free RTA Tools</a> · <a href="https://github.com/Tai-DT/audiotailoc-mcp-skill">MCP</a></sub>
     </td>
+  </tr>
   <tr>
     <td align="center" width="33%">
       <a href="https://neostudy.vercel.app">
@@ -176,6 +177,12 @@ const kai = {
 
 <div align="center">
 
+<a href="https://github.com/Tai-DT/audiotailoc-mcp-skill">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tai-DT&repo=audiotailoc-mcp-skill&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d2ff&icon_color=7928ca&text_color=c9d1d9" />
+</a>
+<a href="https://github.com/Tai-DT/vietnam-karaoke-audio-rta-guide">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tai-DT&repo=vietnam-karaoke-audio-rta-guide&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d2ff&icon_color=7928ca&text_color=c9d1d9" />
+</a>
 <a href="https://github.com/Tai-DT/awesome-google-play-closed-testing">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tai-DT&repo=awesome-google-play-closed-testing&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d2ff&icon_color=7928ca&text_color=c9d1d9" />
 </a>
@@ -235,7 +242,7 @@ const kai = {
 
 | Category | Projects | Tech | Live |
 |:--------:|:--------:|:----:|:----:|
-| 🤖 **AI/MCP Tools** | mcp-tailwind-gemini, mcp-go-gemini, expo-gemini-mcp-server | TypeScript, Go, Gemini AI | — |
+| 🤖 **AI/MCP Tools** | mcp-tailwind-gemini, mcp-go-gemini, expo-gemini-mcp-server, [audiotailoc-mcp-skill](https://github.com/Tai-DT/audiotailoc-mcp-skill) | TypeScript, Go, Cloudflare, MCP | [audiotailoc.com/mcp](https://audiotailoc.com/mcp) · [RTA Handbook](https://tai-dt.github.io/vietnam-karaoke-audio-rta-guide/) |
 | 📱 **Mobile Apps** | EchoLens, NeoStudy, Hue Travel | React Native, Swift, Expo | — |
 | 🌐 **Web Platforms** | TE2SR, AI Support Studio, Portfolio, Audiotailoc | Next.js, NestJS, Cloudflare | [te2sr.com](https://te2sr.com) · [aisupport.studio](https://aisupport.studio) · [taifullstack.com](https://taifullstack.com) · [audiotailoc.com](https://audiotailoc.com) |
 | 🎬 **Creative Tools** | AI Video Creator Pro, Remote Logo Remover | Python, FFmpeg, AI | — |
