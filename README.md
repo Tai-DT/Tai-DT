@@ -61,7 +61,7 @@ const kai = {
       <br/><br/>
       <b>🚀 TE2SR Platform</b>
       <br/>
-      <sub>Next.js • Cloudflare Pages • Mobile QA<br/>Google Play Closed Testing & Store Release</sub>
+      <sub>Next.js • Cloudflare Pages • Mobile QA<br/>Google Play Closed Testing & Store Release · <a href="https://te2sr.com/tools/play-store-screenshot-checker">Free Screenshot Checker</a> · <a href="https://te2sr.com/tools/mcp-server">MCP Server</a></sub>
     </td>
     <td align="center" width="33%">
       <a href="https://taifullstack.com">
@@ -182,6 +182,9 @@ const kai = {
 </a>
 <a href="https://github.com/Tai-DT/vietnam-karaoke-audio-rta-guide">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tai-DT&repo=vietnam-karaoke-audio-rta-guide&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d2ff&icon_color=7928ca&text_color=c9d1d9" />
+</a>
+<a href="https://github.com/Tai-DT/te2sr-play-store-mcp">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tai-DT&repo=te2sr-play-store-mcp&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d2ff&icon_color=7928ca&text_color=c9d1d9" />
 </a>
 <a href="https://github.com/Tai-DT/awesome-google-play-closed-testing">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tai-DT&repo=awesome-google-play-closed-testing&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d2ff&icon_color=7928ca&text_color=c9d1d9" />
